@@ -39,7 +39,7 @@ export const DeviceMockups = {
       <div style="border-radius: 35px; height: 100%; overflow: hidden; width: 100%; -webkit-transform: translateZ(0); transform: translateZ(0);">{screen}</div>
       <div style="background-color: #000; border-radius: 50%; height: 24px; left: 50%; position: absolute; top: 18px; width: 24px; -webkit-transform: translateX(-50%); transform: translateX(-50%);"></div>
     </div>`,
-  phoneIphone14Pro15:
+  phoneAppleIphone14Pro:
     `<div id="content-wrapper" style="background-color: #000; border: 4px solid #555; border-radius: 65px; box-sizing: content-box; padding: 10px; position: relative;">
       <div style="background-color: #444; border-radius: 2px 0 0 2px; height: 35px; left: -7px; position: absolute; top: 160px; width: 3px;"></div>
       <div style="background-color: #444; border-radius: 2px 0 0 2px; height: 65px; left: -7px; position: absolute; top: 220px; width: 3px;"></div>
@@ -48,7 +48,7 @@ export const DeviceMockups = {
       <div style="border-radius: 55px; height: 100%; overflow: hidden; width: 100%; -webkit-transform: translateZ(0); transform: translateZ(0);">{screen}</div>
       <div style="background-color: #000; border-radius: 19px; height: 38px; left: 50%; position: absolute; top: 20px; width: 128px; -webkit-transform: translateX(-50%); transform: translateX(-50%);"></div>
     </div>`,
-  phoneIphone13:
+  phoneAppleIphone13:
     `<div id="content-wrapper" style="background-color: #000; border: 4px solid #555; border-radius: 50px; box-sizing: content-box; padding: 10px; position: relative;">
       <div style="background-color: #444; border-radius: 0.5rem; height: 46px; left: -7px; position: absolute; top: 124px; width: 3px;"></div>
       <div style="background-color: #444; border-radius: 0.5rem; height: 46px; left: -7px; position: absolute; top: 178px; width: 3px;"></div>
@@ -56,13 +56,21 @@ export const DeviceMockups = {
       <div style="border-radius: 40px; height: 100%; overflow: hidden; width: 100%; -webkit-transform: translateZ(0); transform: translateZ(0);">{screen}</div>
       <div style="background-color: #000; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; height: 35px; left: 50%; position: absolute; top: 10px; width: 164px; -webkit-transform: translateX(-50%); transform: translateX(-50%);"></div>
     </div>`,
-  phoneIphone12:
+  phoneAppleIphone12:
     `<div id="content-wrapper" style="background-color: #000; border: 4px solid #555; border-radius: 50px; box-sizing: content-box; padding: 10px; position: relative;">
       <div style="background-color: #444; border-radius: 0.5rem; height: 46px; left: -7px; position: absolute; top: 124px; width: 3px;"></div>
       <div style="background-color: #444; border-radius: 0.5rem; height: 46px; left: -7px; position: absolute; top: 178px; width: 3px;"></div>
       <div style="background-color: #444; border-radius: 0.5rem; height: 64px; position: absolute; right: -7px; top: 142px; width: 3px;"></div>
       <div style="border-radius: 40px; height: 100%; overflow: hidden; width: 100%; -webkit-transform: translateZ(0); transform: translateZ(0);</div>
       <div style="background-color: #000; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; height: 35px; left: 50%; position: absolute; top: 10px; width: 228px; -webkit-transform: translateX(-50%); transform: translateX(-50%);"></div>
+    </div>`,
+  phoneSamsungGalaxyS24:
+    `<div id="content-wrapper" style="background-color: #000; border: 5px solid #555; border-radius: 52px; box-sizing: content-box; padding: 8px; position: relative;">
+      <div style="background-color: #444; border-radius: 0.5rem; height: 20px; left: 50%; position: absolute; top: 10px; transform: translateX(-50%); width: 120px;"></div>
+      <div style="background-color: #444; border-radius: 0.5rem; height: 100px; position: absolute; right: -8px; top: 150px; width: 3px;"></div>
+      <div style="background-color: #444; border-radius: 0.5rem; height: 50px; position: absolute; right: -8px; top: 300px; width: 3px;"></div>
+      <div style="border-radius: 40px; height: 100%; overflow: hidden; width: 100%; -webkit-transform: translateZ(0); transform: translateZ(0);">{screen}</div>
+      <div style="background-color: #000; border-radius: 50%; height: 15px; left: 50%; position: absolute; top: 12px; width: 15px; -webkit-transform: translateX(-50%); transform: translateX(-50%);"></div>
     </div>`,
   phoneSamsungGalaxyS24Ultra:
     `<div id="content-wrapper" style="background-color: #000; border: 5px solid #555; border-radius: 2px; box-sizing: content-box; padding: 8px; position: relative;">
@@ -87,7 +95,15 @@ export const DeviceMockups = {
       <div style="border-radius: 50px; box-shadow: 0 0 0 8px #000, 0 0 0 15px #555, 0 0 0 18px #333; height: 100%; overflow: hidden; position: relative; width: 100%; -webkit-transform: translateZ(0); transform: translateZ(0);">{screen}</div>
       <div style="background-color: #222; background-image: linear-gradient(0deg, transparent 0%, #666 50%, transparent 100%), linear-gradient(0deg, transparent 50%, #555 50%); background-size: 100% 100%, 3px 3px; border-radius: 5px; box-shadow: inset 2px 0 2px #333, inset -2px 0 2px #333; height: 35px; position: absolute; right: 0px; top: 32%; width: 14px;"></div>
     </div>`,
-  watchGalaxy:
+  watchSamsungGalaxyWatch7:
+    `<div id="content-wrapper" style="box-sizing: content-box; padding: 80px 30px; position: relative;">
+      <div style="background-color: #ed753c; border-radius: 0 50% 50% 0; height: 55px; position: absolute; right: 19px; top: 90px; -webkit-transform: rotate(-30deg); transform: rotate(-30deg); width: 10px;"></div>
+      <div style="background-color: #444; border-radius: 0 50% 50% 0; bottom: 90px; height: 55px; position: absolute; right: 19px; -webkit-transform: rotate(30deg); transform: rotate(30deg); width: 10px;"></div>
+      <div style="border-bottom: 90px solid #252525; border-left: 20px solid transparent; border-right: 20px solid transparent; border-radius: 35% 35% 0 0; height: 0; left: 50%; position: absolute; top: 0; width: 160px; -webkit-transform: translateX(-50%); transform: translateX(-50%);"></div>
+      <div style="border-left: 20px solid transparent; border-radius: 0 0 35% 35%; border-right: 20px solid transparent; border-top: 90px solid #252525; bottom: 0; height: 0; left: 50%; position: absolute; width: 160px; -webkit-transform: translateX(-50%); transform: translateX(-50%);"></div>
+      <div style="border-radius: 100%; box-shadow: 0 0 0 14px #151515, 0 0 0 14px #000, 0 0 0 20px #333, 0 0 0 24px #444; height: 100%; overflow: hidden; position: relative; width: 100%; -webkit-transform: translateZ(0); transform: translateZ(0);">{screen}</div>
+    </div>`,
+  watchSamsungGalaxyWatch:
     `<div id="content-wrapper" style="box-sizing: content-box; padding: 80px 30px; position: relative;">
       <div style="background-color: #444; border-radius: 0 50% 50% 0; height: 55px; position: absolute; right: 19px; top: 90px; -webkit-transform: rotate(-30deg); transform: rotate(-30deg); width: 10px;"></div>
       <div style="background-color: #444; border-radius: 0 50% 50% 0; bottom: 90px; height: 55px; position: absolute; right: 19px; -webkit-transform: rotate(30deg); transform: rotate(30deg); width: 10px;"></div>
