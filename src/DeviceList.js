@@ -3342,7 +3342,7 @@ export const DeviceList = {
       modes: {
         horizontal: {
           logicalWidth: 1366,
-          logicalHeight: 768,
+          logicalHeight: 770,
           safeAreaInsets: {
             left: 0,
             top: 0,
